@@ -1,0 +1,1 @@
+- [step1](https://github.com/next-step/java-ladder/pull/1428)
