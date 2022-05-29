@@ -1,1 +1,2 @@
 - [step1](https://github.com/next-step/java-ladder/pull/1428)
+- [step2](https://github.com/next-step/java-ladder/pull/1431)
